@@ -11,6 +11,7 @@
   <a href="https://github.com/Masoudsafari1996"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://github.com/Masoudsafari1996/Masoudsafari1996/blob/main/Masoud_Safari_CV.pdf"><img src="https://img.shields.io/badge/CV-1F4E79?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV" /></a>
   <a href="https://www.linkedin.com/in/masoud-safari-aab58a1b0/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://masoudsafari1996.github.io"><img src="https://img.shields.io/badge/Portfolio-0891B2?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
   <img src="https://img.shields.io/badge/Location-Tabriz%2C%20Iran-0891B2?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=555555" alt="Location: Tabriz, Iran" />
 </p>
 
