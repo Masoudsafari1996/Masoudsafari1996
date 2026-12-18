@@ -8,11 +8,9 @@
 
 <p align="center">
   <a href="mailto:masoudsafari1996@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/YOUR-USERNAME"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://github.com/YOUR-USERNAME/YOUR-USERNAME/blob/main/Masoud_Safari_CV.pdf"><img src="https://img.shields.io/badge/CV-1F4E79?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV" /></a>
-  <!-- LinkedIn: replace YOUR-LINKEDIN and remove the comment marks
+  <a href="https://github.com/Masoudsafari1996"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/Masoudsafari1996/Masoudsafari1996/blob/main/Masoud_Safari_CV.pdf"><img src="https://img.shields.io/badge/CV-1F4E79?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV" /></a>
   <a href="https://www.linkedin.com/in/masoud-safari-aab58a1b0/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  -->
   <img src="https://img.shields.io/badge/Location-Tabriz%2C%20Iran-0891B2?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=555555" alt="Location: Tabriz, Iran" />
 </p>
 
@@ -37,7 +35,7 @@ masoud@lab:~$ █
 
 | Project | Description | Status |
 |---|---|---|
-| [hpt-blade-catia-abaqus](https://github.com/YOUR-USERNAME/hpt-blade-catia-abaqus) | Parametric HPT stage 1 blade and disk built with CATScript in CATIA V5: 29 blade parameters, an Excel design table, an 80-blade rotor and a one-blade sector for ABAQUS | Public |
+| [hpt-blade-catia-abaqus](https://github.com/Masoudsafari1996/hpt-blade-catia-abaqus) | Parametric HPT stage 1 blade and disk built with CATScript in CATIA V5: 29 blade parameters, an Excel design table, an 80-blade rotor and a one-blade sector for ABAQUS | Public |
 | Pipe and flange fault detection | M.Sc. research: MATLAB finite element models of a fluid-conveying pipe with bolted flanges, excited by a pipeline inspection gauge, with faults found by the superlet transform and checked on a test rig | Code released after publication |
 
 ### 🧰 Tools
